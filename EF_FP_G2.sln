@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EF_FP_G2", "EF_FP_G2\EF_FP_G2.csproj", "{0F68C6CE-195C-4769-85C8-5E8BA733421E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Supermercado_Clases", "Supermercado_Clases\Supermercado_Clases.csproj", "{F93FF6B7-1346-449C-BCB5-5AA506ACD964}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0F68C6CE-195C-4769-85C8-5E8BA733421E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F68C6CE-195C-4769-85C8-5E8BA733421E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F68C6CE-195C-4769-85C8-5E8BA733421E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F68C6CE-195C-4769-85C8-5E8BA733421E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F93FF6B7-1346-449C-BCB5-5AA506ACD964}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F93FF6B7-1346-449C-BCB5-5AA506ACD964}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F93FF6B7-1346-449C-BCB5-5AA506ACD964}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F93FF6B7-1346-449C-BCB5-5AA506ACD964}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9E0DCF4-6897-4E02-8F69-B840B3EA3854}
+	EndGlobalSection
+EndGlobal
